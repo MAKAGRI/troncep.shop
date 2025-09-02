@@ -1,182 +1,116 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PAT Cargo VAD LLC</title>
-    <style>
-        html {
-            scroll-behavior: smooth;
-        }
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f4f4f4;
-            color: #333;
-        }
-        nav {
-            background: #000;
-            color: #fff;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 15px 30px;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-        nav .logo {
-            font-size: 24px;
-            font-weight: bold;
-        }
-        nav ul {
-            list-style: none;
-            display: flex;
-            margin: 0;
-            padding: 0;
-        }
-        nav ul li {
-            margin: 0 15px;
-        }
-        nav ul li a {
-            color: #fff;
-            text-decoration: none;
-            font-size: 16px;
-        }
-        .hero {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: center;
-            padding: 80px 20px;
-            background: #111;
-            color: #fff;
-            min-height: 100vh;
-            animation: fadeIn 2s ease-in-out;
-        }
-        .hero-text {
-            max-width: 500px;
-            padding: 20px;
-            animation: slideInLeft 1.5s ease;
-        }
-        .hero-text h1 {
-            font-size: 48px;
-            margin-bottom: 20px;
-        }
-        .hero-text p {
-            font-size: 18px;
-            line-height: 1.6;
-        }
-        .hero-img img {
-            max-width: 400px;
-            width: 100%;
-            border-radius: 10px;
-            animation: slideInRight 1.5s ease;
-        }
-        .section {
-            padding: 60px 20px;
-            text-align: center;
-            max-width: 900px;
-            margin: 0 auto;
-            opacity: 0;
-            transform: translateY(50px);
-            transition: all 1s ease;
-        }
-        .section.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-        .section h2 {
-            font-size: 32px;
-            margin-bottom: 20px;
-        }
-        .section p {
-            font-size: 18px;
-            line-height: 1.8;
-            color: #555;
-        }
-        .contact {
-            background: #e9e9e9;
-            padding: 60px 20px;
-        }
-        footer {
-            background: #000;
-            color: #fff;
-            text-align: center;
-            padding: 20px;
-            font-size: 14px;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-        }
-        @keyframes slideInLeft {
-            from { transform: translateX(-50px); opacity: 0; }
-            to { transform: translateX(0); opacity: 1; }
-        }
-        @keyframes slideInRight {
-            from { transform: translateX(50px); opacity: 0; }
-            to { transform: translateX(0); opacity: 1; }
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LA CABANE CHJARASGIU</title>
+  <style>
+    :root{
+      --green:#1f4d2a;
+      --beige:#f2e6cf;
+      --accent:#d4a017;
+      --card:#ffffff;
+      --bg:#fafaf5;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#222}
+    a{color:var(--green);text-decoration:none}
+    header{background:var(--green);color:#fff;text-align:center;padding:28px 16px;border-bottom:5px solid var(--accent)}
+    header h1{margin:0;font-size:2.4rem}
+    header p{margin:6px 0 0}
+    nav{background:#15351d;text-align:center;padding:12px}
+    nav a{color:#fff;margin:0 14px;font-weight:700}
+    nav a:hover{color:var(--accent)}
+    .hero{max-width:1100px;margin:22px auto;display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:center;padding:0 14px}
+    .hero img{width:100%;border-radius:12px;border:4px solid var(--accent)}
+    .hero .box{background:var(--card);border-left:6px solid var(--accent);border-radius:12px;padding:16px}
+    .section{max-width:1100px;margin:22px auto;background:var(--card);padding:22px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+    .section h2{margin:0 0 12px;color:var(--green)}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    ul{margin:0;padding-left:18px;line-height:1.8}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
+    .gallery img{width:100%;border-radius:10px;border:2px solid var(--accent)}
+    footer{background:var(--green);color:#fff;text-align:center;padding:18px;margin-top:26px;border-top:5px solid var(--accent)}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}}
+  </style>
 </head>
 <body>
 
-    <nav>
-        <div class="logo">PAT Cargo VAD LLC</div>
+  <header>
+    <h1>LA CABANE CHJARASGIU</h1>
+    <p>Marché de fruits & légumes • Galéria, Corse</p>
+  </header>
+
+  <nav>
+    <a href="#about">À propos</a>
+    <a href="#produits">Produits</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <img src="https://avatars.mds.yandex.net/i?id=aa041d8fe13ddc5cf77e9dbc012ae22212e4b5cf-12519862-images-thumbs&n=13" alt="Fruits Corse">
+    <div class="box">
+      <h2>Saveurs de Corse</h2>
+      <p>La Cabane Chjarasgiu propose des fruits et légumes frais directement de la Vallée du Fango, dans un cadre authentique et respectueux de la nature.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>À propos</h2>
+    <div class="two-col">
+      <p><strong>La Cabane Chjarasgiu</strong> est située au cœur de <strong>GALERIA (Corse)</strong>, dans la vallée du Fango. Nous privilégions des produits locaux, de saison, et un service chaleureux pour habitants comme visiteurs.</p>
+      <p>Adresse : <strong>VALLÉE DU FANGO D351 FANGO 20245, Galeria, Corse, France</strong></p>
+    </div>
+  </section>
+
+  <!-- PRODUITS -->
+  <section id="produits" class="section">
+    <h2>Nos Produits</h2>
+    <ul>
+      <li>Fruits frais de saison (figues, clémentines, agrumes…)</li>
+      <li>Légumes corses cultivés localement</li>
+      <li>Produits artisanaux & spécialités régionales</li>
+      <li>Marché direct du producteur au consommateur</li>
+    </ul>
+  </section>
+
+  <!-- GALERIE -->
+  <section id="galerie" class="section">
+    <h2>Galerie</h2>
+    <div class="gallery">
+      <img src="https://avatars.mds.yandex.net/i?id=9405c7deeca4b931dc228c91ee1bbab68992d0ef-5490985-images-thumbs&n=13" alt="Fruits du marché">
+      <img src="https://avatars.mds.yandex.net/i?id=d094c1227ddfd73b9f631bab7dfa6977aa8a8c28-5268986-images-thumbs&n=13" alt="Panier frais">
+      <img src="https://avatars.mds.yandex.net/i?id=97aae85ba4031048dafeed64c3a4aebc-4236738-images-thumbs&n=13" alt="Marché en Corse">
+      <img src="https://s3images.coroflot.com/user_files/individual_files/488348_9GMPqXzvxuQu8f7Sg9zPKTDkp.jpg" alt="Produits artisanaux">
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <div class="two-col">
+      <div>
+        <p>📧 <strong>Email :</strong> <a href="mailto:contact@troncep.shop">contact@troncep.shop</a></p>
+        <p>📞 <strong>Téléphone :</strong> <a href="tel:+33745463176">+33 7 45 46 31 76</a></p>
+        <p>📍 <strong>Adresse :</strong> Vallée du Fango D351, 20245 Galeria, Corse</p>
+      </div>
+      <div>
+        <p><em>Horaires</em></p>
         <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
+          <li>Lundi – Vendredi : 8h00 – 18h00</li>
+          <li>Samedi : 9h00 – 14h00</li>
+          <li>Dimanche : Fermé</li>
         </ul>
-    </nav>
-
-    <div class="hero" id="home">
-        <div class="hero-text">
-            <h1>PAT Cargo VAD LLC</h1>
-            <p>Your trusted partner in transportation and warehousing. We provide reliable cargo services and storage solutions to meet your business needs with efficiency and care.</p>
-        </div>
-        <div class="hero-img">
-            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?ixlib=rb-4.0.3&auto=format&fit=crop&w=934&q=80" alt="Cargo Services">
-        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="section" id="about">
-        <h2>About Us</h2>
-        <p>PAT Cargo VAD LLC is a Domestic LLC based in Arizona, offering specialized services in transportation and warehousing. With a focus on reliability and customer satisfaction, we have been serving businesses since 2021.</p>
-        <p><strong>Registered Address:</strong><br>
-        2902 W Sweetwater Ave, Apt 2190, Phoenix, AZ 85029, United States</p>
-    </div>
-
-    <div class="section contact" id="contact">
-        <h2>Contact Us</h2>
-        <p><strong>Email:</strong> <a href="mailto:contact@patcargovadllc.click">contact@patcargovadllc.click</a></p>
-        <p><strong>Agent Address:</strong><br>
-        2902 W Sweetwater Ave, Apt 2190, Phoenix, AZ 85029, United States</p>
-    </div>
-
-    <footer>
-        &copy; 2025 PAT Cargo VAD LLC. All rights reserved.
-    </footer>
-
-    <script>
-        // Intersection Observer for fade-in effect
-        const sections = document.querySelectorAll('.section');
-        const observer = new IntersectionObserver(entries => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
-            });
-        }, {
-            threshold: 0.1
-        });
-
-        sections.forEach(section => {
-            observer.observe(section);
-        });
-    </script>
+  <footer>
+    <p>&copy; 2025 La Cabane Chjarasgiu — Marché local Corse</p>
+  </footer>
 
 </body>
 </html>
